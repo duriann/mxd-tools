@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-11-29T15:01:42.412Z",
+  "builtAt": "2026-11-29T15:32:50.219Z",
   "mode": "minify-and-obfuscate",
-  "releaseSha256": "edbd47f75f0d4f989b0841a677c153f86e84e79d205a90c3941c47fa52da29b9",
+  "releaseSha256": "29c4b182bc039a7ec81954013fc39a92d33e0aa53a591f165032f0f42615701b",
   "files": [
     {
       "file": "index.html:inline-1",
@@ -145,8 +145,8 @@
     },
     {
       "file": "minimap-reader.js",
-      "sourceBytes": 11069,
-      "outputBytes": 6537
+      "sourceBytes": 11461,
+      "outputBytes": 6600
     },
     {
       "file": "minimap-worker.js",
@@ -242,7 +242,7 @@
     "experience-worker.js": "145fb4189bfa2083881482a9fa71786a30bf110b33e9bcd29c24cbf631f19fce",
     "drop-worker.js": "60ac81b06427ff84dcc2bae115796b608fa54bdf8d65a633cafee3a938695b0b",
     "drop-detector.js": "6c3767b21ba93bcb52e5270876491d9a56875d1ed8087f9f7587b919ea983fc8",
-    "minimap-reader.js": "b89fbb414ea5a01d6fee9e5a5833221da95f2a8eefd11c6a01c7d62855618763",
+    "minimap-reader.js": "bf8d754783ed5a023a14163796c2528a28dc6de3cbf01d9adb71ad60807931a0",
     "minimap-worker.js": "cd5503019b1e47fd6183a1ece3f5faa9706d99450043cf9e54a5f63596fb5237",
     "drop-map.js": "e82a4c02e59a45da17d213f54541538bce9e6ec0f86a6bf4b1646615a9f9aea2",
     "sprite-atlas.js": "0696306ac0ba81b4366dd3e6c162c58dcbae2c30939abca9893820e94b54e587",
@@ -374,7 +374,7 @@
     "experience-worker.js": "11dc74c86473813c0133f115ca2bfded59d5728e82443f19c806d798defafda2",
     "drop-worker.js": "40e35e91955c115da3ab865f4659f7ec1077d5cf6a18e09ba79944c3f7291c0c",
     "drop-detector.js": "b689d4c904f16539714bf14e25181566a2aee2244f2484a3a14026ccb9678a81",
-    "minimap-reader.js": "619607a89754eb559f9a164d15849ea19a673d659b2a801e010b9a4d3a4937a2",
+    "minimap-reader.js": "141e71ec27e088259814ed1e72027bac9b36c8c75fcb29e20de7601c07d4c082",
     "minimap-worker.js": "5b62fba85ed3f011177d1f8174dfdf97d5eee412723546a8c9d249699bdd5465",
     "drop-map.js": "2facb9d4961f238695690b65db3892d9c41e2b42a20cd048e24876682b646fe4",
     "sprite-atlas.js": "3a395e1368b585d737471e3ea50c37fbf294bd398215f902cf5e97de126cabde",
