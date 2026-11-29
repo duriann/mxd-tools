@@ -820,6 +820,11 @@
           <section class="panel drop-config" aria-labelledby="dropConfigTitle">
             <h2 id="dropConfigTitle">选择要提醒的物品</h2>
             <label class="option"><input id="dropEnabled" type="checkbox" />启用掉落物提醒</label>
+            <div class="drop-field">
+              <label for="dropMinScore">图标匹配阈值 <output id="dropMinScoreValue" for="dropMinScore">92%</output></label>
+              <input id="dropMinScore" type="range" min="85" max="99" step="1" value="92" aria-describedby="dropMinScoreHint" />
+              <small id="dropMinScoreHint">默认 92%。调低更容易识别，也可能增加误报。</small>
+            </div>
             <label class="drop-field">监控范围
               <select id="dropMode">
                 <option value="map">当前地图的怪物掉落</option>

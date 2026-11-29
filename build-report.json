@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-11-27T11:34:37.853Z",
+  "builtAt": "2026-11-29T04:06:02.829Z",
   "mode": "minify-and-obfuscate",
-  "releaseSha256": "23b0a63e60d96ae90a6e1b6fb043c5aeef2b65da1f59b63f4419b9704e7e472f",
+  "releaseSha256": "b0ebab4dede57bd5d484110e74da169087518b3cb8fa4d3786c9a94cea54db7e",
   "files": [
     {
       "file": "index.html:inline-1",
@@ -95,8 +95,8 @@
     },
     {
       "file": "drop-ui.js",
-      "sourceBytes": 23152,
-      "outputBytes": 16477
+      "sourceBytes": 23718,
+      "outputBytes": 16971
     },
     {
       "file": "buff-reminder.js",
@@ -130,13 +130,13 @@
     },
     {
       "file": "drop-worker.js",
-      "sourceBytes": 7316,
-      "outputBytes": 6415
+      "sourceBytes": 7344,
+      "outputBytes": 6479
     },
     {
       "file": "drop-detector.js",
-      "sourceBytes": 19788,
-      "outputBytes": 12242
+      "sourceBytes": 20404,
+      "outputBytes": 12743
     },
     {
       "file": "minimap-reader.js",
@@ -209,7 +209,7 @@
     "opencv.js": "688ccf2a737aa677414f5f90b5f321138e5df7520b24611cb3d88e0617dd70ce",
     "assets/drop-monitor/catalog.json": "23a758b30998c352b793b354ebf48b99de61ff2c6d99a0ccc5794ed117c2a7ad",
     "assets/drop-monitor/platforms.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
-    "index.html": "50c8ba32a8bdf0540499536b7206a73eb44d797876ce675ced3b0bcd52b24547",
+    "index.html": "a86f666deec408c5e55d876166c6a123802613a4fd7e06ca1c9762e26b874315",
     "theme.js": "579bfac8c5fc516cb656fdd3f987a18f6daea6b682cd25693063c59ade098a27",
     "experience.js": "2dd1dc07a329df75db47c0e9ee64b2b50140d6852dfebcf00309c67eff8ff9ee",
     "detection-scheduler.js": "67254bd8c529fe61c71f7c5f4430ec02a2db48379d5f7cf8167eb174ec46d288",
@@ -227,15 +227,15 @@
     "monitor-ui.js": "440491f75ee48781963239d40b3ee5cf7f6ebc6acaa6ad8685646edcb612b75a",
     "fullpage.js": "c7473d3dc17c1c2d7cc3937815b68b70537134072f660f6c3dcee77536a6fcbf",
     "platform.js": "d0a059e6d18f92a4baa98350fe2220a03619bca5ac29d6dfdad0e1f52b4f108f",
-    "drop-ui.js": "1d5ef723236c97003125552a678ddcd8413f8cc762c05b771c15071363d62c27",
+    "drop-ui.js": "044820f1a12a1e55855322be9572e01476d984589b644aee9a1074fc5b7bca0f",
     "buff-reminder.js": "4cef0568f240ce9acb9c62071ccf8f6a8329bc8aa8f88f2bdf405026a64c9e34",
     "buff-catalog.js": "79446683894a85238050495ac83c3c4a2ba9e196646f100a0886355da1bac959",
     "buff-ui.js": "70447258d5594aac07a6604a414cd03a57fc4eb405db74092439041dc990cddf",
     "minimap-monitor.js": "24d3fd677bde7483e21d1e1f7defef731026718a57a894ff0b14571779dbfd84",
     "widget.js": "8802a67fbb19e269e077bf1424969fc44eff640060eb5ba339892c471ae15da5",
     "experience-worker.js": "145fb4189bfa2083881482a9fa71786a30bf110b33e9bcd29c24cbf631f19fce",
-    "drop-worker.js": "5a64e4500527b963f678458988417b227f1b28f51beec250f7afa00469809437",
-    "drop-detector.js": "656e05fb7326f23aa0ccd9221c95c973c20d620dd47d33047bfcd9ed308dcb6f",
+    "drop-worker.js": "60ac81b06427ff84dcc2bae115796b608fa54bdf8d65a633cafee3a938695b0b",
+    "drop-detector.js": "6c3767b21ba93bcb52e5270876491d9a56875d1ed8087f9f7587b919ea983fc8",
     "minimap-reader.js": "b89fbb414ea5a01d6fee9e5a5833221da95f2a8eefd11c6a01c7d62855618763",
     "minimap-worker.js": "cd5503019b1e47fd6183a1ece3f5faa9706d99450043cf9e54a5f63596fb5237",
     "drop-map.js": "e20767f2ce7ff76e425e32162bb6ba8da79e7bd07f4bd95d7888118f1033e398",
@@ -340,7 +340,7 @@
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.br": "53cc13e08322f9eb423229daa7bc8fc84bc0e2db2e41e750887f2ddd54ebb23c",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.gz": "c641b9a55c0d5f23307e8959a232686282696745a6dc3258904b1f596651b543",
-    "index.html": "e949fbb71b103b426286fa91ffe4a2a893204ab9ecade0570d1032af68e5a8f1",
+    "index.html": "0b8f0f318e942cd1a35cbb24991068712c927b64691cf55466691dc7a6a3628a",
     "theme.js": "ac3638380211328fe785afb7968aa80e61dbc83c95d0813e7afa63d2ef5b242a",
     "experience.js": "962045ab6ed04eca8bf845518e9371af11dca3e256e1f974fcc675002e37ec18",
     "detection-scheduler.js": "1918bfa02e932a553f0afd9b7cbe4be8df8563a048f86d08738f1dffc1018cb8",
@@ -358,15 +358,15 @@
     "monitor-ui.js": "cfd44e697394923385192d6fb737926d5e6dcff1d69ecfbed0c0fcf83f524d88",
     "fullpage.js": "352568928b917541c67a47a1d842a14dc1050092f8cc593b2a5d4e06a376bc25",
     "platform.js": "113c8901023ce2f837316a6ccd6a58a48d1daa1455472a7479ed21e9c827cb76",
-    "drop-ui.js": "3d5b513b1768c51acd3a8ddc5c351848cf9b2692b08d60431ea726881db62b2a",
+    "drop-ui.js": "8d2d83c9e0df8a6b2f020b5ff7950c70069ae27cfdac5105e0b7d37e8304945c",
     "buff-reminder.js": "0b680e43954fe20e07f26bfb88520bfad1415c7cfcb44b3b8f98389c128079a0",
     "buff-catalog.js": "cc484e09c4828d93e5bd49d77878286f37ab689487ff11d705d3f9ee0d59e629",
     "buff-ui.js": "63fe0d28f06d3cf52a4216f6f797b347019d9cca5ef78a9b4accc0d550b9b03d",
     "minimap-monitor.js": "6a4d23946d7b624530abc6e64f7dbd2070dbf8b6eebd83b0991ce10d6e323b4b",
     "widget.js": "bc2e91d7eade9d4fc4ad9cb4a59cb2ea04ea7c9a720ae152b5add609e023955a",
     "experience-worker.js": "de6dd56dae90747586881ed1bafa07b5d7f8c68492a49296f8b63228b3efa29d",
-    "drop-worker.js": "d7f589bfe09d893da7fd251f71ad46132509b190921464b06e8554fe8430273f",
-    "drop-detector.js": "f310a16711bf8cfaae8cb612b414250580c02db8a8a84143242db9fdea3828d0",
+    "drop-worker.js": "6601f821c6c8b679892ebfd47141b0ce11b548aeb35ea47a959df19acbc7aa9d",
+    "drop-detector.js": "f81b498413e986d26b71a7acd2f94cc9c44449f0c707c5be6f61e1c75196f2e5",
     "minimap-reader.js": "84ba65a0c169869f7db2f04ab21522e8e393a447b4c175bae077712ecc2b5b18",
     "minimap-worker.js": "1f4b561ee92516da35ac5b390b37bb2ddc6ce753b1c660c92b03dbffef9e2609",
     "drop-map.js": "ee723202b58c8d1b3c926ccdcb5dfe01aac0f748e800ea6677d9b17d787a6320",
