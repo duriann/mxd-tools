@@ -163,6 +163,13 @@
                   <span>Boss 提醒</span>
                   <input id="bossEnabled" type="checkbox" />
                 </label>
+                <details class="settings-details" id="bossSettings">
+                  <summary>Boss 提醒设置</summary>
+                  <label class="settings-field">匹配阈值（%） <input id="bossThreshold" type="number" min="60" max="100" step="1" value="90" /></label>
+                  <label class="settings-field">搜索 Boss <input id="bossQuery" type="search" placeholder="名称或 ID" autocomplete="off" /></label>
+                  <div id="bossResults" class="boss-results" aria-label="监控目标"></div>
+                  <small id="bossStatus" class="settings-hint" role="status" hidden></small>
+                </details>
                 <label class="setting-row">
                   <span>掉线、登录页、无响应和黑屏提醒</span>
                   <input id="disconnectEnabled" type="checkbox" checked />
@@ -172,13 +179,6 @@
                   <input id="visitorEnabled" type="checkbox" />
                 </label>
               </div>
-              <details class="settings-details" id="bossSettings">
-                <summary>Boss 提醒设置</summary>
-                <label class="settings-field">匹配阈值（%） <input id="bossThreshold" type="number" min="60" max="100" step="1" value="90" /></label>
-                <label class="settings-field">搜索 Boss <input id="bossQuery" type="search" placeholder="名称或 ID" autocomplete="off" /></label>
-                <div id="bossResults" class="boss-results" aria-label="监控目标"></div>
-                <small id="bossStatus" class="settings-hint" role="status" hidden></small>
-              </details>
               <details class="settings-details">
                 <summary>高级检测选项</summary>
                 <label class="setting-row">
@@ -322,12 +322,8 @@
                   <span>标出预览命中区域</span>
                   <input id="showBoxes" type="checkbox" checked />
                 </label>
-                <label class="setting-row">
-                  <span>匿名使用统计</span>
-                  <input id="anonymousStatsEnabled" type="checkbox" checked />
-                </label>
-                <p class="hint">官网统计访问次数、功能使用、监控时长及性能，帮助改进工具。不上传游戏画面、角色名字或密钥，明细保留 30 天；可随时关闭。离线版不发送统计。</p>
               </div>
+              <small class="settings-hint">官网默认发送匿名使用统计，涵盖访问次数、功能使用、监控时长及性能。统计不含游戏画面、角色名字或密钥，明细保留 30 天。离线版不发送统计。</small>
             </section>
           </div>
           <div class="settings-column">

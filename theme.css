@@ -421,7 +421,8 @@ main.app-shell { padding-bottom: 16px; }
   cursor: pointer;
   font-size: 13px;
 }
-.settings-options > .setting-row + .setting-row { border-top: 1px solid var(--panel-line); }
+.settings-options > .setting-row + .setting-row,
+#bossSettings + .setting-row { border-top: 1px solid var(--panel-line); }
 .setting-row small { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; }
 .setting-row:has(select) { grid-template-columns: minmax(0, 1fr) minmax(0, min(52%, 180px)); }
 .settings-card select, .settings-card :is(input[type="text"], input[type="password"]) { width: 100%; min-width: 0; }
@@ -497,6 +498,7 @@ main.app-shell { padding-bottom: 16px; }
 :is(.settings-details, .monitor-log) > summary:hover { color: var(--accent); }
 .monitor-log summary .overview-tag { margin-inline-start: auto; font-weight: 400; }
 .settings-details > .setting-row { padding-inline: 1px; }
+#bossSettings { margin: 0 10px 8px; }
 .boss-results { display: grid; gap: 6px; }
 .boss-results label:not([hidden]) {
   display: flex; align-items: center; gap: 9px; padding: 4px 8px;

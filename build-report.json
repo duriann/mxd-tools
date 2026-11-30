@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-11-30T02:53:03.525Z",
+  "builtAt": "2026-11-30T03:15:40.937Z",
   "mode": "minify-and-obfuscate",
-  "releaseSha256": "cb6b08ace084c7d7b75d84bfc2a3542011d184f3b780a2532d72502b52594c45",
+  "releaseSha256": "7b0298d2a5ca957dab2d6026067fb354240db3e739fcaf351e5398d2ce93500c",
   "files": [
     {
       "file": "index.html:inline-1",
@@ -15,8 +15,8 @@
     },
     {
       "file": "analytics.js",
-      "sourceBytes": 8790,
-      "outputBytes": 7806
+      "sourceBytes": 8083,
+      "outputBytes": 7321
     },
     {
       "file": "experience.js",
@@ -219,9 +219,9 @@
     "opencv.js": "688ccf2a737aa677414f5f90b5f321138e5df7520b24611cb3d88e0617dd70ce",
     "assets/drop-monitor/catalog.json": "23a758b30998c352b793b354ebf48b99de61ff2c6d99a0ccc5794ed117c2a7ad",
     "assets/drop-monitor/platforms.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
-    "index.html": "627a45a66a8ca31c217eb364df44e3a006f21840c877f4775a0178416144db64",
+    "index.html": "83e2ba2495f3268b065660f43e2a6244bbbc75ca9b9e706d279563a62ce3ca2a",
     "theme.js": "579bfac8c5fc516cb656fdd3f987a18f6daea6b682cd25693063c59ade098a27",
-    "analytics.js": "2f5c49deb56479f46716d2a865041418ac79a93d70ddea03eece6dda7650e856",
+    "analytics.js": "a755054250280d7833b116b05b8a6416b4cafe07114ebb28b664066ab1044766",
     "experience.js": "2dd1dc07a329df75db47c0e9ee64b2b50140d6852dfebcf00309c67eff8ff9ee",
     "detection-scheduler.js": "67254bd8c529fe61c71f7c5f4430ec02a2db48379d5f7cf8167eb174ec46d288",
     "gm-hat-detector.js": "72a334a067ec7a2b50da80bd9b4bcb0470d7baebd7e57d2f7dbad9e65029b0b3",
@@ -275,7 +275,7 @@
     "assets/drop-monitor/minimaps.cf110e371e34dcea.png": "cf110e371e34dcea5b508a6e3e340d05023ba0a53a019d08fc94318092f0c1e5",
     "assets/drop-monitor/minimaps.78cb988ab67fb5cf.png": "78cb988ab67fb5cff654726f070c811bf2fb192c318e58b85322c860e992b4a7",
     "assets/drop-monitor/minimaps.e3f0bb3a8e70b563.png": "e3f0bb3a8e70b563559ac7ea4fedca2e42bf05d9560769f6fab28c9a1d70296c",
-    "theme.css": "29314b82e5cd3fca0529ceb13f7f2a8c9b9d2274ac7d95ab02f93e28810c61bb",
+    "theme.css": "ca8f8d865f190393db8979095baa3a8dbb3acef21f605ab9b4536600e03bcf06",
     "qrcode.jpg": "fb2b0770af2441f8ee4e9c3423ce87e2393b444161de87b7b16b7be668d5c422",
     "assets/gm-reminder/wizet-hat.png": "6da51960f8cf36d49359ebec95408de07782ab51c070544f2e5cd2a72605d91c",
     "serve_detector.ps1": "8f4c946a4789d8949538f7ec2a66558e7d0e742460e78c325e2f3bbebb87d92e",
@@ -356,9 +356,9 @@
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.br": "53cc13e08322f9eb423229daa7bc8fc84bc0e2db2e41e750887f2ddd54ebb23c",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.gz": "c641b9a55c0d5f23307e8959a232686282696745a6dc3258904b1f596651b543",
-    "index.html": "b5899fe1f63d73a99aa9fee18f1307ea6a18fcd2fde29b9448746afee053bae1",
+    "index.html": "78af7322a7947a152d9ea9bd6a9d6f40202f105c1c8a234aa5538375f9f312e3",
     "theme.js": "b90e9f8d3743a74f8b67dfc6a38499ee360847cfae2596ab086daa245e3708e6",
-    "analytics.js": "9d63d6caaccd1e95bd6f72ef43862a2a88dd6d03264e7ae298cf0b454561e6df",
+    "analytics.js": "5fc60cf1e70eb9f4dd1046d556a4bc96b0b61c42d698897652e13a1676246a92",
     "experience.js": "4c5a9514f231a17b35f3efafc4497f1bf94850c23ee4707565fe511a5a0a2359",
     "detection-scheduler.js": "971ad63cdaafda912206da1d414e2bab12e6fc1bb682e5680d258c12970aae56",
     "gm-hat-detector.js": "31c183ddef241479d9a08d40156b026e1ce2912c3aea1aa6d14aa67a7c4feb6d",
@@ -412,7 +412,7 @@
     "assets/drop-monitor/minimaps.cf110e371e34dcea.png": "cf110e371e34dcea5b508a6e3e340d05023ba0a53a019d08fc94318092f0c1e5",
     "assets/drop-monitor/minimaps.78cb988ab67fb5cf.png": "78cb988ab67fb5cff654726f070c811bf2fb192c318e58b85322c860e992b4a7",
     "assets/drop-monitor/minimaps.e3f0bb3a8e70b563.png": "e3f0bb3a8e70b563559ac7ea4fedca2e42bf05d9560769f6fab28c9a1d70296c",
-    "theme.css": "29314b82e5cd3fca0529ceb13f7f2a8c9b9d2274ac7d95ab02f93e28810c61bb",
+    "theme.css": "ca8f8d865f190393db8979095baa3a8dbb3acef21f605ab9b4536600e03bcf06",
     "qrcode.jpg": "fb2b0770af2441f8ee4e9c3423ce87e2393b444161de87b7b16b7be668d5c422",
     "assets/gm-reminder/wizet-hat.png": "6da51960f8cf36d49359ebec95408de07782ab51c070544f2e5cd2a72605d91c",
     "serve_detector.ps1": "8f4c946a4789d8949538f7ec2a66558e7d0e742460e78c325e2f3bbebb87d92e",
