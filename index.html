@@ -161,15 +161,14 @@
                 </label>
                 <label class="setting-row">
                   <span>Boss 提醒</span>
-                  <input id="bossEnabled" type="checkbox" />
+                  <input id="bossEnabled" type="checkbox" aria-controls="bossSettings" />
                 </label>
-                <details class="settings-details" id="bossSettings">
-                  <summary>Boss 提醒设置</summary>
+                <div id="bossSettings">
                   <label class="settings-field">匹配阈值（%） <input id="bossThreshold" type="number" min="60" max="100" step="1" value="90" /></label>
                   <label class="settings-field">搜索 Boss <input id="bossQuery" type="search" placeholder="名称或 ID" autocomplete="off" /></label>
                   <div id="bossResults" class="boss-results" aria-label="监控目标"></div>
                   <small id="bossStatus" class="settings-hint" role="status" hidden></small>
-                </details>
+                </div>
                 <label class="setting-row">
                   <span>掉线、登录页、无响应和黑屏提醒</span>
                   <input id="disconnectEnabled" type="checkbox" checked />
