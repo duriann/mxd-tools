@@ -1,12 +1,12 @@
 {
-  "builtAt": "2026-11-29T15:32:50.219Z",
+  "builtAt": "2026-11-30T02:53:03.525Z",
   "mode": "minify-and-obfuscate",
-  "releaseSha256": "29c4b182bc039a7ec81954013fc39a92d33e0aa53a591f165032f0f42615701b",
+  "releaseSha256": "cb6b08ace084c7d7b75d84bfc2a3542011d184f3b780a2532d72502b52594c45",
   "files": [
     {
       "file": "index.html:inline-1",
-      "sourceBytes": 59732,
-      "outputBytes": 37052
+      "sourceBytes": 60801,
+      "outputBytes": 37611
     },
     {
       "file": "theme.js",
@@ -21,7 +21,7 @@
     {
       "file": "experience.js",
       "sourceBytes": 32339,
-      "outputBytes": 21968
+      "outputBytes": 21988
     },
     {
       "file": "detection-scheduler.js",
@@ -31,32 +31,42 @@
     {
       "file": "gm-hat-detector.js",
       "sourceBytes": 5482,
-      "outputBytes": 3573
+      "outputBytes": 3579
     },
     {
       "file": "dialog-validation.js",
       "sourceBytes": 13728,
-      "outputBytes": 9597
+      "outputBytes": 9606
     },
     {
       "file": "speech-alerts.js",
-      "sourceBytes": 13840,
-      "outputBytes": 11245
+      "sourceBytes": 13935,
+      "outputBytes": 11106
     },
     {
       "file": "alarm-sounds.js",
-      "sourceBytes": 14263,
-      "outputBytes": 13195
+      "sourceBytes": 14300,
+      "outputBytes": 13145
     },
     {
       "file": "remote-push.js",
-      "sourceBytes": 16016,
-      "outputBytes": 11675
+      "sourceBytes": 16065,
+      "outputBytes": 11616
     },
     {
       "file": "cv-loader.js",
       "sourceBytes": 3090,
       "outputBytes": 3001
+    },
+    {
+      "file": "drop-detector.js",
+      "sourceBytes": 20749,
+      "outputBytes": 12780
+    },
+    {
+      "file": "boss-reminder.js",
+      "sourceBytes": 5286,
+      "outputBytes": 4449
     },
     {
       "file": "sound-ui.js",
@@ -81,7 +91,7 @@
     {
       "file": "experience-preview.js",
       "sourceBytes": 6478,
-      "outputBytes": 6157
+      "outputBytes": 6162
     },
     {
       "file": "monitor-ui.js",
@@ -136,22 +146,17 @@
     {
       "file": "drop-worker.js",
       "sourceBytes": 7344,
-      "outputBytes": 6498
-    },
-    {
-      "file": "drop-detector.js",
-      "sourceBytes": 20404,
-      "outputBytes": 12764
+      "outputBytes": 6468
     },
     {
       "file": "minimap-reader.js",
       "sourceBytes": 11461,
-      "outputBytes": 6600
+      "outputBytes": 6583
     },
     {
       "file": "minimap-worker.js",
       "sourceBytes": 6673,
-      "outputBytes": 5701
+      "outputBytes": 5691
     },
     {
       "file": "drop-map.js",
@@ -166,7 +171,7 @@
     {
       "file": "auto-platform.js",
       "sourceBytes": 9115,
-      "outputBytes": 6456
+      "outputBytes": 6495
     },
     {
       "file": "buff-worker.js",
@@ -206,7 +211,7 @@
     }
   },
   "sources": {
-    "tools/build-release.cjs": "0f0b3bca0aab70a6e583f77cdc14f918a62db1cfa41447bc6a070a9a2ea1d540",
+    "tools/build-release.cjs": "514ffd3218cece1a4c0b5288cf498e4d7e1d0ebdce2c2ae53b4b5ef63322aedf",
     "tools/release-output.cjs": "7f366f71334abda32c0f26fc6729e392defbc5c1706f37009a7518ca85d95344",
     "tools/prepare-opencv.cjs": "56dbf0bd55f9a8401afff1a147fe1d6b01741f354896524e428d95928d1be75f",
     "package.json": "98a5f904f645f40b7a900e7c671ac7c1e742dd14a7e351d1d10e398326172a38",
@@ -214,17 +219,19 @@
     "opencv.js": "688ccf2a737aa677414f5f90b5f321138e5df7520b24611cb3d88e0617dd70ce",
     "assets/drop-monitor/catalog.json": "23a758b30998c352b793b354ebf48b99de61ff2c6d99a0ccc5794ed117c2a7ad",
     "assets/drop-monitor/platforms.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
-    "index.html": "a399e01aed049d0788a45bd5476d7db5bf139ae757376913ed903ca723921ed3",
+    "index.html": "627a45a66a8ca31c217eb364df44e3a006f21840c877f4775a0178416144db64",
     "theme.js": "579bfac8c5fc516cb656fdd3f987a18f6daea6b682cd25693063c59ade098a27",
     "analytics.js": "2f5c49deb56479f46716d2a865041418ac79a93d70ddea03eece6dda7650e856",
     "experience.js": "2dd1dc07a329df75db47c0e9ee64b2b50140d6852dfebcf00309c67eff8ff9ee",
     "detection-scheduler.js": "67254bd8c529fe61c71f7c5f4430ec02a2db48379d5f7cf8167eb174ec46d288",
     "gm-hat-detector.js": "72a334a067ec7a2b50da80bd9b4bcb0470d7baebd7e57d2f7dbad9e65029b0b3",
     "dialog-validation.js": "c053b777b4a309e855ef66b89f23f63fb5f13f898e3798379ed8b67d02abe944",
-    "speech-alerts.js": "c51a677c4edd8b2cd44a540b39d9598cb71719908cd244086eeff0953f42ebd7",
-    "alarm-sounds.js": "41bde01494c925cb9627b9e885f4217475ac7c8c61da8a82f9fbc873872bf20f",
-    "remote-push.js": "e491d4f4755e7eec70d37a50770d451630944acf420d338b0ecfe5f60559a3a9",
+    "speech-alerts.js": "dbcb4c0e629d231e8371554c5497883785f0101b53e1e8fa811ab389c93459fc",
+    "alarm-sounds.js": "c8f623adb2b1c35aa70f9c9ab203331f9a81bea843206e48380cfa86eed931cc",
+    "remote-push.js": "1928c6f71968f0e10c306deb8104115467eb6eca94f8956801d2b2b6c4709884",
     "cv-loader.js": "dc48be175f1e059345f46e2b8b399d5a28e72ae39818a2881355bf5ce06934ae",
+    "drop-detector.js": "5d020ab335aec18309ab38a52bbd1ed343f046077ee6133a72867f765c9d3505",
+    "boss-reminder.js": "fe499122a945eba1f6f1a0a1b72c32d1d4b3235a8cbf80beab678b72973c31bb",
     "sound-ui.js": "4542b33ac519c560221c2c230d8e76cfe7a563616b688262d14b39d44880cf55",
     "experience-history.js": "33b7e0960a8d8d12b608ba702bf0dad7054f096dab6f836da88e2f2932782602",
     "experience-low-alert.js": "d28acfb88fecf772ed0196473fd5dfb132d5ef7b18b1f59ab34361d1f5fc656a",
@@ -241,7 +248,6 @@
     "widget.js": "8802a67fbb19e269e077bf1424969fc44eff640060eb5ba339892c471ae15da5",
     "experience-worker.js": "145fb4189bfa2083881482a9fa71786a30bf110b33e9bcd29c24cbf631f19fce",
     "drop-worker.js": "60ac81b06427ff84dcc2bae115796b608fa54bdf8d65a633cafee3a938695b0b",
-    "drop-detector.js": "6c3767b21ba93bcb52e5270876491d9a56875d1ed8087f9f7587b919ea983fc8",
     "minimap-reader.js": "bf8d754783ed5a023a14163796c2528a28dc6de3cbf01d9adb71ad60807931a0",
     "minimap-worker.js": "cd5503019b1e47fd6183a1ece3f5faa9706d99450043cf9e54a5f63596fb5237",
     "drop-map.js": "e82a4c02e59a45da17d213f54541538bce9e6ec0f86a6bf4b1646615a9f9aea2",
@@ -269,13 +275,17 @@
     "assets/drop-monitor/minimaps.cf110e371e34dcea.png": "cf110e371e34dcea5b508a6e3e340d05023ba0a53a019d08fc94318092f0c1e5",
     "assets/drop-monitor/minimaps.78cb988ab67fb5cf.png": "78cb988ab67fb5cff654726f070c811bf2fb192c318e58b85322c860e992b4a7",
     "assets/drop-monitor/minimaps.e3f0bb3a8e70b563.png": "e3f0bb3a8e70b563559ac7ea4fedca2e42bf05d9560769f6fab28c9a1d70296c",
-    "theme.css": "e589b030e499dd1771704c60eed82db803856ede043008d76cc9b5f32d99ea59",
+    "theme.css": "29314b82e5cd3fca0529ceb13f7f2a8c9b9d2274ac7d95ab02f93e28810c61bb",
     "qrcode.jpg": "fb2b0770af2441f8ee4e9c3423ce87e2393b444161de87b7b16b7be668d5c422",
     "assets/gm-reminder/wizet-hat.png": "6da51960f8cf36d49359ebec95408de07782ab51c070544f2e5cd2a72605d91c",
     "serve_detector.ps1": "8f4c946a4789d8949538f7ec2a66558e7d0e742460e78c325e2f3bbebb87d92e",
     "LocalStaticServer.cs": "ea11dc4aa8dd160ed33436879c614b7acde7af210dc277b578d5a67d546c7d51",
     "双击我打开就行.bat": "b54056ede23fc00fa65a718da26dc334ba921779b70f88581e4433240dd26f47",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assets/boss-reminder/6090001.png": "c19200081c80bc5c4c67692b9cd992894bcc19b9e22914362206bb80d4e91814",
+    "assets/boss-reminder/6090001-templates.png": "7ab74096c63b6b4f847b6b8003f894a50be09f1bf253c63de99b2ef88c93ac19",
+    "assets/boss-reminder/6090000.png": "2ed3fccdf2c909d69afebec3f93c39dbfeebccc174f0efd7987f05a7a881066d",
+    "assets/boss-reminder/6090000-templates.png": "7f533aa59a9bb581b5e02ddcf3e8f4da177249e699f530695ba7a49d89f5d21f",
     "assets/buff-reminder/1001003.png": "f12dd6ec2a8d84aa3027c8fdf15ccdc2c214be94fcadbea93f3eae75423382ef",
     "assets/buff-reminder/1101004.png": "b70f14a96985ef9c4257cc25f484301e445c7beedec51765d37960db51cef882",
     "assets/buff-reminder/1101005.png": "ea2d9d7fbea990df254ecbaeb22fbcc71733c389411276103a64e38573a6fd5a",
@@ -346,40 +356,41 @@
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.br": "53cc13e08322f9eb423229daa7bc8fc84bc0e2db2e41e750887f2ddd54ebb23c",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.gz": "c641b9a55c0d5f23307e8959a232686282696745a6dc3258904b1f596651b543",
-    "index.html": "fa196df05b6d319206b4d04f4b5596c292d61ba1c8adbcc5b0c0f1c67b4b0166",
-    "theme.js": "0cce196bb83249f83c3a1ab0db10daee3401a2e7f469faf62e814374dd6a330e",
-    "analytics.js": "60b3b4a18030ff958512c468277aff76f9af7c42baac93e9fa1fc2ae30a751f5",
-    "experience.js": "4591586801789f8226d0b66bca244f8c0498c1e9a15fd2bc7f4c170f5af41123",
-    "detection-scheduler.js": "510f5622c5c8fc66ae1077897dc9e88591df818e989e5468082754952279b358",
-    "gm-hat-detector.js": "7e4a2b86bc9d707800051f30af43c6ea594c742b19b65daad797205485864c93",
-    "dialog-validation.js": "92e48a8df6c3303946c8763c3de3b526912df050b4abc3844b5e6ca9cbc29203",
-    "speech-alerts.js": "54c4556bfdbb582c42addf28d35d7f114366f5a834a25a3dbcaf44cb1d4a983b",
-    "alarm-sounds.js": "b7f87d6ebf22904c72bac1686eb1ba0b04c72869af5a5520eb91ccc7617d8a2f",
-    "remote-push.js": "44506ad7313f897a6cad5cfca8aabcf45379cd00fd2cf8df8d3b395995bc6be2",
-    "cv-loader.js": "26baefd053a6664f445ae11be3ef9bf248341ff0daa94e738f9dcaa7b1c175e6",
-    "sound-ui.js": "e712af2755e08cd632355f1c64727df8ccf424ae6aa91aecc92655e1570b78ed",
-    "experience-history.js": "044486b55dcd1c6345b4570de4f3fc035605a79ebe24432fdd5b4515ecb01c46",
-    "experience-low-alert.js": "68fe91ef78c09813555d7d238452a2b356c89b22cda414a06d4c04f830c484c0",
-    "experience-ui.js": "d5c357039931051c044e3d8e9536d3754b39f052ec1017a81ae726677db516bd",
-    "experience-preview.js": "14f50dfce36c30e792dba3f21b8725047922136b3de41d8bdfae876de6be175b",
-    "monitor-ui.js": "b4939a2e5f36d48155a417d508eeea88172bb505331e37780ced971c94b8be31",
-    "fullpage.js": "707e8b66c7457b9479ed1cd8e22ed846128ed3b9e53d6612020c3e50dcd72ef5",
-    "platform.js": "2e10ea06f08732579ee7a258ef3c304873b5e8e12fc1d842e93dbb75b1f65da2",
-    "drop-ui.js": "f27c51d92b0d130aebada573a9daacb6e5709e70c4dee0bf0e790e427a3f6464",
-    "buff-reminder.js": "b77f2bbce94ed7c98aa9c2b52e0d754e96582820a1109d91d665546e602f8ef3",
-    "buff-catalog.js": "ab8b1d7996990c05c82990a6da03e3a63f7dd8bee90b36563bdfd6d155f72a1a",
-    "buff-ui.js": "3fb2dc84f12efdbd71452d631334a871525b44cf5356809970ca2d140e899677",
-    "minimap-monitor.js": "01aef5baf9adedafd7bf868e7319c745a483602a3d6397a4681da19930192634",
-    "widget.js": "5eb12828fc6e35b182dd83e237fc25913ad04185adf73efa3f6457295203f1db",
-    "experience-worker.js": "11dc74c86473813c0133f115ca2bfded59d5728e82443f19c806d798defafda2",
-    "drop-worker.js": "40e35e91955c115da3ab865f4659f7ec1077d5cf6a18e09ba79944c3f7291c0c",
-    "drop-detector.js": "b689d4c904f16539714bf14e25181566a2aee2244f2484a3a14026ccb9678a81",
-    "minimap-reader.js": "141e71ec27e088259814ed1e72027bac9b36c8c75fcb29e20de7601c07d4c082",
-    "minimap-worker.js": "5b62fba85ed3f011177d1f8174dfdf97d5eee412723546a8c9d249699bdd5465",
-    "drop-map.js": "2facb9d4961f238695690b65db3892d9c41e2b42a20cd048e24876682b646fe4",
-    "sprite-atlas.js": "3a395e1368b585d737471e3ea50c37fbf294bd398215f902cf5e97de126cabde",
-    "auto-platform.js": "bc7649a846add3a00e009c08588b756b0590c75799be450629a84190993de43d",
-    "buff-worker.js": "eeb24df57491a8204988b2fa0910268a6ecf042df3fd7711254a1551597d1145",
+    "index.html": "b5899fe1f63d73a99aa9fee18f1307ea6a18fcd2fde29b9448746afee053bae1",
+    "theme.js": "b90e9f8d3743a74f8b67dfc6a38499ee360847cfae2596ab086daa245e3708e6",
+    "analytics.js": "9d63d6caaccd1e95bd6f72ef43862a2a88dd6d03264e7ae298cf0b454561e6df",
+    "experience.js": "4c5a9514f231a17b35f3efafc4497f1bf94850c23ee4707565fe511a5a0a2359",
+    "detection-scheduler.js": "971ad63cdaafda912206da1d414e2bab12e6fc1bb682e5680d258c12970aae56",
+    "gm-hat-detector.js": "31c183ddef241479d9a08d40156b026e1ce2912c3aea1aa6d14aa67a7c4feb6d",
+    "dialog-validation.js": "a88d7f8c28784d271457afab98f7c88b45dd770e344c4b6970f369577d8140af",
+    "speech-alerts.js": "a264dd0953b5583de1d6adeff055977a7280a40d612405ea629d5735c96e87f2",
+    "alarm-sounds.js": "158cf3e23674ac5c11706bc64bee0e5e614773f40d67a8e20c71777b8c0f1ef3",
+    "remote-push.js": "d9ecb58219d2269790e9bef85932ed89761003718150175f5803fa87c77d3dc5",
+    "cv-loader.js": "2ee572e261e8cb0e697280e3435daa89eac29552d3abf40d6854510a12db93e5",
+    "drop-detector.js": "4852be3a3b788d0738ea46e0541cd06e0e4bfdceec6cd518b3916a31a4fa9b7f",
+    "boss-reminder.js": "ca1b9f4d844732710ea1ba588e8f2ad35ad56e4a03dfa9cb9050a8ba941fc6e5",
+    "sound-ui.js": "fdfdcfd79b27a46d852b7e3ba017f1a4a1a9b418427ff49216d35cc94c3a98d6",
+    "experience-history.js": "2ab5c3ae0a61e27f0e18a606b206cfd4ed92a8050b7b2baf8d85adbfd5483169",
+    "experience-low-alert.js": "4778796986686dcf247259fd4a4dd1cb8ae858dabb4f8b28dfd27a887e77902a",
+    "experience-ui.js": "6161a944a0b4c87a55666a936dbdf2a86096630fd6fbcf4776067e76306ed997",
+    "experience-preview.js": "57ed21ad5e4cdc0a035cc1d69335de93c8c29d653988ca7c79b2f180ab6a9113",
+    "monitor-ui.js": "ec42b5daea2648fa4a95b005019c57550691c05d53335e0d8ac68549061d15ed",
+    "fullpage.js": "d40b477f607e2453bab4f8ee55b675b75be012a7d9d0b8601d877bbec8ae08ae",
+    "platform.js": "f449c98413edcd5dc480555a84c6df75c431da2ed2f0c64da49c8cb74d16482d",
+    "drop-ui.js": "92822719a80ec351345fb7f27e8f5857e9e52d144af10eea401a5820275740ce",
+    "buff-reminder.js": "3c40a8000ff269aa94d59779f2b995a5762dade1940d4e28cba3be40f30f6fe3",
+    "buff-catalog.js": "2a22e40c41b9f122c9b64b81d9f1f10ce9ce78675f9a2772807a2dca1c579268",
+    "buff-ui.js": "81b6640f6e5f8e08fcd17c231c0442c84ee6ced59ac4cb43e6c2b6ef59137cd1",
+    "minimap-monitor.js": "306e094da216677bc680b59f4b5bc65fcda5f3bb2d365680eb2a37d9b16612e4",
+    "widget.js": "d0986dff72e65e36c8497a2ea194a5e99039af4ce0cacde0945e8cd8b40b59c4",
+    "experience-worker.js": "ebebbef8d16773621da487be76755f673af1012009ab624518cc343f206df635",
+    "drop-worker.js": "a4c9698ead636917aa1f145e04dda0f8239b68f45f74784b8323a89cb26753c1",
+    "minimap-reader.js": "bc6dd9d9f90281af532b507315616a0cbfcb549dad7fe281afe03635ec1b8693",
+    "minimap-worker.js": "9ab7156c8a1c810215926b1dd3242ef7ea5f68d1882a8e1283ea6add35efb900",
+    "drop-map.js": "0ed0a2f4267f69fcc85c946d56a74279c83a05201b0dad4acb49fa511ad320f9",
+    "sprite-atlas.js": "8dd41dbe914ef4465ebbf6e050af92467f8c442e3bf05e42214bec12b082fa4f",
+    "auto-platform.js": "3dcf60ecd8598c53d4a5cdf02706a65715cb9887f4236ee46bffa6a0a0f286e0",
+    "buff-worker.js": "537904813bc05f5c74dde49d83923e9e11e7e324730354f02760ac58ec030f00",
     "assets/drop-monitor/items.75ad88620a0de162.png": "75ad88620a0de162604bf984df6a21daa831d49fce5977843fad7ece561f8c9b",
     "assets/drop-monitor/items.9230781da01999ac.png": "9230781da01999ac09d3d01ddd28d172d577fdf58ccfbd082dbdfafbafb0ea6b",
     "assets/drop-monitor/items.001f44ea19689106.png": "001f44ea19689106a373cf5a1e54aaaf0ce99febec4ccb886f617c9f5049903b",
@@ -401,13 +412,17 @@
     "assets/drop-monitor/minimaps.cf110e371e34dcea.png": "cf110e371e34dcea5b508a6e3e340d05023ba0a53a019d08fc94318092f0c1e5",
     "assets/drop-monitor/minimaps.78cb988ab67fb5cf.png": "78cb988ab67fb5cff654726f070c811bf2fb192c318e58b85322c860e992b4a7",
     "assets/drop-monitor/minimaps.e3f0bb3a8e70b563.png": "e3f0bb3a8e70b563559ac7ea4fedca2e42bf05d9560769f6fab28c9a1d70296c",
-    "theme.css": "e589b030e499dd1771704c60eed82db803856ede043008d76cc9b5f32d99ea59",
+    "theme.css": "29314b82e5cd3fca0529ceb13f7f2a8c9b9d2274ac7d95ab02f93e28810c61bb",
     "qrcode.jpg": "fb2b0770af2441f8ee4e9c3423ce87e2393b444161de87b7b16b7be668d5c422",
     "assets/gm-reminder/wizet-hat.png": "6da51960f8cf36d49359ebec95408de07782ab51c070544f2e5cd2a72605d91c",
     "serve_detector.ps1": "8f4c946a4789d8949538f7ec2a66558e7d0e742460e78c325e2f3bbebb87d92e",
     "LocalStaticServer.cs": "ea11dc4aa8dd160ed33436879c614b7acde7af210dc277b578d5a67d546c7d51",
     "双击我打开就行.bat": "b54056ede23fc00fa65a718da26dc334ba921779b70f88581e4433240dd26f47",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assets/boss-reminder/6090001.png": "c19200081c80bc5c4c67692b9cd992894bcc19b9e22914362206bb80d4e91814",
+    "assets/boss-reminder/6090001-templates.png": "7ab74096c63b6b4f847b6b8003f894a50be09f1bf253c63de99b2ef88c93ac19",
+    "assets/boss-reminder/6090000.png": "2ed3fccdf2c909d69afebec3f93c39dbfeebccc174f0efd7987f05a7a881066d",
+    "assets/boss-reminder/6090000-templates.png": "7f533aa59a9bb581b5e02ddcf3e8f4da177249e699f530695ba7a49d89f5d21f",
     "assets/buff-reminder/1001003.png": "f12dd6ec2a8d84aa3027c8fdf15ccdc2c214be94fcadbea93f3eae75423382ef",
     "assets/buff-reminder/1101004.png": "b70f14a96985ef9c4257cc25f484301e445c7beedec51765d37960db51cef882",
     "assets/buff-reminder/1101005.png": "ea2d9d7fbea990df254ecbaeb22fbcc71733c389411276103a64e38573a6fd5a",

@@ -497,6 +497,12 @@ main.app-shell { padding-bottom: 16px; }
 :is(.settings-details, .monitor-log) > summary:hover { color: var(--accent); }
 .monitor-log summary .overview-tag { margin-inline-start: auto; font-weight: 400; }
 .settings-details > .setting-row { padding-inline: 1px; }
+.boss-results { display: grid; gap: 6px; }
+.boss-results label:not([hidden]) {
+  display: flex; align-items: center; gap: 9px; padding: 4px 8px;
+  border: 1px solid var(--panel-line); border-radius: 8px; cursor: pointer;
+}
+.boss-results img { width: 42px; height: 42px; object-fit: contain; }
 .settings-details > small { display: block; margin-block: 8px; }
 .settings-details > ul { margin: 0; padding-inline-start: 19px; }
 .settings-details > ul li + li { margin-top: 5px; }
