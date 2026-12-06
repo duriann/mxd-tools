@@ -764,9 +764,10 @@
           <legend>提醒设置</legend>
           <div class="buff-option">
             <label for="buffWarnSeconds">即将结束</label>
-            <span><input id="buffWarnSeconds" aria-label="提前提醒秒数" type="number" min="1" max="600" step="1" /> 秒前</span>
+            <span><input id="buffWarnSeconds" aria-label="提前提醒秒数" aria-describedby="buffWarnHint" type="number" min="1" max="600" step="1" /> 秒前</span>
             <input id="buffWarnEnabled" type="checkbox" role="switch" aria-label="启用即将结束提醒" />
           </div>
+          <p id="buffWarnHint" class="hint">自动提醒设为 60 秒以内时，以确认读到的倒计时为准。</p>
           <div class="buff-option">
             <label for="buffEndEnabled">消失提醒</label>
             <input id="buffEndEnabled" type="checkbox" role="switch" />

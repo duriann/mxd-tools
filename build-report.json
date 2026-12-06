@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-02T13:49:25.655Z",
+  "builtAt": "2026-12-06T06:43:50.046Z",
   "mode": "minify-and-obfuscate",
-  "releaseSha256": "37f145ab54cd1e2ec4ea515028504d8a87062998ba9f77590139895308e01183",
+  "releaseSha256": "c4fe9cc8f84d0c04742832fe7231945dca804468b3682286f91bbc35a4a202ae",
   "files": [
     {
       "file": "index.html:inline-1",
@@ -60,8 +60,8 @@
     },
     {
       "file": "drop-detector.js",
-      "sourceBytes": 20749,
-      "outputBytes": 12780
+      "sourceBytes": 21812,
+      "outputBytes": 12939
     },
     {
       "file": "boss-reminder.js",
@@ -115,8 +115,8 @@
     },
     {
       "file": "buff-reminder.js",
-      "sourceBytes": 11709,
-      "outputBytes": 8896
+      "sourceBytes": 12157,
+      "outputBytes": 9100
     },
     {
       "file": "buff-catalog.js",
@@ -125,8 +125,8 @@
     },
     {
       "file": "buff-ui.js",
-      "sourceBytes": 25449,
-      "outputBytes": 19084
+      "sourceBytes": 25557,
+      "outputBytes": 19031
     },
     {
       "file": "minimap-monitor.js",
@@ -219,7 +219,7 @@
     "opencv.js": "688ccf2a737aa677414f5f90b5f321138e5df7520b24611cb3d88e0617dd70ce",
     "assets/drop-monitor/catalog.json": "23a758b30998c352b793b354ebf48b99de61ff2c6d99a0ccc5794ed117c2a7ad",
     "assets/drop-monitor/platforms.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
-    "index.html": "01b5e2683976e2777455bc57548ab43f99ba2eb0d4b5aa1864e456597e456994",
+    "index.html": "f5775283659f35a27ad3e2b73cdce8754e0b4d5acb76c9c768bca34172fb1fc8",
     "theme.js": "579bfac8c5fc516cb656fdd3f987a18f6daea6b682cd25693063c59ade098a27",
     "analytics.js": "a755054250280d7833b116b05b8a6416b4cafe07114ebb28b664066ab1044766",
     "experience.js": "2dd1dc07a329df75db47c0e9ee64b2b50140d6852dfebcf00309c67eff8ff9ee",
@@ -230,7 +230,7 @@
     "alarm-sounds.js": "4dbaafcc6436155e1d80d6d52237dd3d9a0257f0e86ae85f771c8f2116e0ca0b",
     "remote-push.js": "1928c6f71968f0e10c306deb8104115467eb6eca94f8956801d2b2b6c4709884",
     "cv-loader.js": "dc48be175f1e059345f46e2b8b399d5a28e72ae39818a2881355bf5ce06934ae",
-    "drop-detector.js": "5d020ab335aec18309ab38a52bbd1ed343f046077ee6133a72867f765c9d3505",
+    "drop-detector.js": "6d3e824682d583c338bf924efcaf70d366e3c53e8a6093591a7d610e3ac7126d",
     "boss-reminder.js": "fe499122a945eba1f6f1a0a1b72c32d1d4b3235a8cbf80beab678b72973c31bb",
     "sound-ui.js": "4542b33ac519c560221c2c230d8e76cfe7a563616b688262d14b39d44880cf55",
     "experience-history.js": "33b7e0960a8d8d12b608ba702bf0dad7054f096dab6f836da88e2f2932782602",
@@ -241,9 +241,9 @@
     "fullpage.js": "c7473d3dc17c1c2d7cc3937815b68b70537134072f660f6c3dcee77536a6fcbf",
     "platform.js": "d0a059e6d18f92a4baa98350fe2220a03619bca5ac29d6dfdad0e1f52b4f108f",
     "drop-ui.js": "0286b77d7299a58abd4aae85f10b8fd1e893f23b8bbe0a282698a875f222f8ca",
-    "buff-reminder.js": "803cfafc2e3de03e92327c514bb994948ae2728de695d05715c86897b75e4b72",
+    "buff-reminder.js": "a10b447d724ef1b15f41670dd86ff4d014842e8f8fa7d532bcfafc72ac5255dd",
     "buff-catalog.js": "79446683894a85238050495ac83c3c4a2ba9e196646f100a0886355da1bac959",
-    "buff-ui.js": "2a3150ec9434c197d2ac05584365aacffcc6574a4e772f8df7cb71a08b3bce22",
+    "buff-ui.js": "5cd94ad849625704c46b0a935cad7caf24dee66ba7d253f2bfdca174726d50d7",
     "minimap-monitor.js": "24d3fd677bde7483e21d1e1f7defef731026718a57a894ff0b14571779dbfd84",
     "widget.js": "8802a67fbb19e269e077bf1424969fc44eff640060eb5ba339892c471ae15da5",
     "experience-worker.js": "145fb4189bfa2083881482a9fa71786a30bf110b33e9bcd29c24cbf631f19fce",
@@ -357,7 +357,7 @@
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.br": "53cc13e08322f9eb423229daa7bc8fc84bc0e2db2e41e750887f2ddd54ebb23c",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.gz": "c641b9a55c0d5f23307e8959a232686282696745a6dc3258904b1f596651b543",
-    "index.html": "880eaafa1ea130531819f92fb0f287a4abf20379d4e3bd1d9d879537a7381d57",
+    "index.html": "e9a693a211eac29b428d084ef22280b95406b326c6a813b16e6c4f8b4591143a",
     "theme.js": "b90e9f8d3743a74f8b67dfc6a38499ee360847cfae2596ab086daa245e3708e6",
     "analytics.js": "5fc60cf1e70eb9f4dd1046d556a4bc96b0b61c42d698897652e13a1676246a92",
     "experience.js": "4c5a9514f231a17b35f3efafc4497f1bf94850c23ee4707565fe511a5a0a2359",
@@ -368,7 +368,7 @@
     "alarm-sounds.js": "2e0057769997a209246e204e3403bec29ae414299cc80aa5ebc19031e9c0b590",
     "remote-push.js": "d9ecb58219d2269790e9bef85932ed89761003718150175f5803fa87c77d3dc5",
     "cv-loader.js": "2ee572e261e8cb0e697280e3435daa89eac29552d3abf40d6854510a12db93e5",
-    "drop-detector.js": "4852be3a3b788d0738ea46e0541cd06e0e4bfdceec6cd518b3916a31a4fa9b7f",
+    "drop-detector.js": "4c03cb21890c972dffb8dc7b03f477ef3e0f2919f37b971a98191497783e8efc",
     "boss-reminder.js": "ca1b9f4d844732710ea1ba588e8f2ad35ad56e4a03dfa9cb9050a8ba941fc6e5",
     "sound-ui.js": "fdfdcfd79b27a46d852b7e3ba017f1a4a1a9b418427ff49216d35cc94c3a98d6",
     "experience-history.js": "2ab5c3ae0a61e27f0e18a606b206cfd4ed92a8050b7b2baf8d85adbfd5483169",
@@ -379,9 +379,9 @@
     "fullpage.js": "d40b477f607e2453bab4f8ee55b675b75be012a7d9d0b8601d877bbec8ae08ae",
     "platform.js": "f449c98413edcd5dc480555a84c6df75c431da2ed2f0c64da49c8cb74d16482d",
     "drop-ui.js": "92822719a80ec351345fb7f27e8f5857e9e52d144af10eea401a5820275740ce",
-    "buff-reminder.js": "ddee638282a92905ef4e6558464afed926027f8c924f6750a13f44aaf0efe50c",
+    "buff-reminder.js": "f41e3d2ea9860f68d1b6c7cdf0606e8b9608aea60f41d1ca1e1482c61a59e658",
     "buff-catalog.js": "2a22e40c41b9f122c9b64b81d9f1f10ce9ce78675f9a2772807a2dca1c579268",
-    "buff-ui.js": "8bbb1177d4f7120cfe26d30e170c780bda8b37afa30494ba32419ff8635de10a",
+    "buff-ui.js": "b100fc941e6be549dfead408f21457547faf62fc56bedf00b43b8ed026b107df",
     "minimap-monitor.js": "306e094da216677bc680b59f4b5bc65fcda5f3bb2d365680eb2a37d9b16612e4",
     "widget.js": "d0986dff72e65e36c8497a2ea194a5e99039af4ce0cacde0945e8cd8b40b59c4",
     "experience-worker.js": "ebebbef8d16773621da487be76755f673af1012009ab624518cc343f206df635",
