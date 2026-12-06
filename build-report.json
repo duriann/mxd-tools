@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-06T09:35:51.034Z",
+  "builtAt": "2026-12-06T16:08:31.632Z",
   "mode": "minify-and-obfuscate",
-  "releaseSha256": "bddbbb6efb82ba6d0f6db540055334ec8d256192b16fb9c7b182bb7dc9d71f62",
+  "releaseSha256": "0769c4e7b60384b8ea646872aa7adb6d48259842de28ed0830410f554564fbe4",
   "files": [
     {
       "file": "index.html:inline-1",
@@ -219,7 +219,7 @@
     "opencv.js": "688ccf2a737aa677414f5f90b5f321138e5df7520b24611cb3d88e0617dd70ce",
     "assets/drop-monitor/catalog.json": "23a758b30998c352b793b354ebf48b99de61ff2c6d99a0ccc5794ed117c2a7ad",
     "assets/drop-monitor/platforms.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
-    "index.html": "d29b0b534a4fb979b8e9b0e126e72e7d002dcf7129df3aaa081b066f3475b627",
+    "index.html": "5bf3828950273ed6579d97637c0c906ea82784cc42f144beae9719f1907f65ce",
     "theme.js": "579bfac8c5fc516cb656fdd3f987a18f6daea6b682cd25693063c59ade098a27",
     "analytics.js": "a755054250280d7833b116b05b8a6416b4cafe07114ebb28b664066ab1044766",
     "experience.js": "2dd1dc07a329df75db47c0e9ee64b2b50140d6852dfebcf00309c67eff8ff9ee",
@@ -357,7 +357,7 @@
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json": "fcdd673f2d5bff5da489deb5326ffd30acf60ddfcc0bd5f29031a661b75ad95a",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.br": "53cc13e08322f9eb423229daa7bc8fc84bc0e2db2e41e750887f2ddd54ebb23c",
     "assets/drop-monitor/platforms.fcdd673f2d5bff5d.json.gz": "c641b9a55c0d5f23307e8959a232686282696745a6dc3258904b1f596651b543",
-    "index.html": "7220d69a582e0525dbe3edf0f5907c676bef875d26370a1020746fe5aec7d50c",
+    "index.html": "d2bbff1f59e0bedcd61f9776d17b3bd0650fd0ec01ad671d0d7aeaea4b9cd551",
     "theme.js": "b90e9f8d3743a74f8b67dfc6a38499ee360847cfae2596ab086daa245e3708e6",
     "analytics.js": "5fc60cf1e70eb9f4dd1046d556a4bc96b0b61c42d698897652e13a1676246a92",
     "experience.js": "4c5a9514f231a17b35f3efafc4497f1bf94850c23ee4707565fe511a5a0a2359",
