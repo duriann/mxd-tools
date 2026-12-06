@@ -197,6 +197,7 @@
                   <span>免框选掉台检测 <small id="platformAutoStatus" class="value" role="status">等待共享游戏窗口</small></span>
                   <input id="autoPlatformEnabled" type="checkbox" checked />
                 </label>
+                <button id="minimapCalibrationOpen" type="button" hidden>放大点选角色标记</button>
               </div>
               <small class="settings-hint">共享后保持小地图展开，角色站稳即可建立起始平台。确认落到较低的平台后提醒。</small>
               <details class="settings-details">
@@ -892,6 +893,16 @@
         </div>
       </section>
     </main>
+    <dialog id="minimapCalibrationDialog" aria-labelledby="minimapCalibrationTitle">
+      <h2 id="minimapCalibrationTitle">放大点选角色标记</h2>
+      <p>请让角色站稳，然后点击冻结画面里自己的黄点中心。</p>
+      <canvas id="minimapCalibrationCanvas" aria-label="放大的小地图"></canvas>
+      <p id="minimapCalibrationNote" class="hint" role="status">尚未点选</p>
+      <div class="toolbar">
+        <button id="minimapCalibrationSave" type="button" class="primary" disabled>应用校准</button>
+        <button id="minimapCalibrationCancel" type="button">取消</button>
+      </div>
+    </dialog>
     <dialog id="dropRegionDialog" aria-labelledby="dropRegionTitle">
       <h2 id="dropRegionTitle">框选掉落扫描区域</h2>
       <p>拖动框住游戏地面，避开背包、对话框、小地图等界面。</p>

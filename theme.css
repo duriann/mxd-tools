@@ -424,6 +424,7 @@ main.app-shell { padding-bottom: 16px; }
 .settings-options > .setting-row + .setting-row,
 #bossSettings + .setting-row { border-top: 1px solid var(--panel-line); }
 .setting-row small { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; }
+#minimapCalibrationOpen { margin: 0 11px 9px; }
 .setting-row:has(select) { grid-template-columns: minmax(0, 1fr) minmax(0, min(52%, 180px)); }
 .settings-card select, .settings-card :is(input[type="text"], input[type="password"]) { width: 100%; min-width: 0; }
 #settingsScreen :is(select, input[type="number"], input[type="text"], input[type="password"]) {
@@ -751,6 +752,10 @@ main.app-shell { padding-bottom: 16px; }
 }
 .monitor-app dialog::backdrop { background: #09101bcc; }
 .monitor-app dialog canvas { display: block; width: 100%; height: auto; max-height: 65vh; object-fit: contain; }
+.monitor-app #minimapCalibrationDialog { width: min(100% - 24px, 640px); max-height: calc(100dvh - 24px); overflow: auto; }
+.monitor-app #minimapCalibrationCanvas {
+  max-width: 100%; max-height: 55dvh; margin-inline: auto; cursor: crosshair; image-rendering: pixelated;
+}
 #regionCanvas { touch-action: none; cursor: crosshair; }
 #experiencePreviewStatus { color: var(--yellow); }
 #experiencePreviewStatus[data-state="success"] { color: var(--green); }
