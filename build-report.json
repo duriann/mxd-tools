@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-06T16:08:31.632Z",
+  "builtAt": "2026-12-08T08:18:23.565Z",
   "mode": "minify-and-obfuscate",
-  "releaseSha256": "0769c4e7b60384b8ea646872aa7adb6d48259842de28ed0830410f554564fbe4",
+  "releaseSha256": "74f2aa2bf734d57a0dfb820b281a0558866fd0d9537b662a864d29b16087676d",
   "files": [
     {
       "file": "index.html:inline-1",
@@ -20,8 +20,8 @@
     },
     {
       "file": "experience.js",
-      "sourceBytes": 32339,
-      "outputBytes": 21988
+      "sourceBytes": 32616,
+      "outputBytes": 22058
     },
     {
       "file": "detection-scheduler.js",
@@ -222,7 +222,7 @@
     "index.html": "5bf3828950273ed6579d97637c0c906ea82784cc42f144beae9719f1907f65ce",
     "theme.js": "579bfac8c5fc516cb656fdd3f987a18f6daea6b682cd25693063c59ade098a27",
     "analytics.js": "a755054250280d7833b116b05b8a6416b4cafe07114ebb28b664066ab1044766",
-    "experience.js": "2dd1dc07a329df75db47c0e9ee64b2b50140d6852dfebcf00309c67eff8ff9ee",
+    "experience.js": "547350d66555a5b859d36680b4f2c82e592d9a1d71ddb2b90712e15447f966ad",
     "detection-scheduler.js": "67254bd8c529fe61c71f7c5f4430ec02a2db48379d5f7cf8167eb174ec46d288",
     "gm-hat-detector.js": "72a334a067ec7a2b50da80bd9b4bcb0470d7baebd7e57d2f7dbad9e65029b0b3",
     "dialog-validation.js": "c053b777b4a309e855ef66b89f23f63fb5f13f898e3798379ed8b67d02abe944",
@@ -360,7 +360,7 @@
     "index.html": "d2bbff1f59e0bedcd61f9776d17b3bd0650fd0ec01ad671d0d7aeaea4b9cd551",
     "theme.js": "b90e9f8d3743a74f8b67dfc6a38499ee360847cfae2596ab086daa245e3708e6",
     "analytics.js": "5fc60cf1e70eb9f4dd1046d556a4bc96b0b61c42d698897652e13a1676246a92",
-    "experience.js": "4c5a9514f231a17b35f3efafc4497f1bf94850c23ee4707565fe511a5a0a2359",
+    "experience.js": "3e8a6435fa22a7907cd30cbeb057bf207137b782c2b5f2b113383abe97cefae3",
     "detection-scheduler.js": "971ad63cdaafda912206da1d414e2bab12e6fc1bb682e5680d258c12970aae56",
     "gm-hat-detector.js": "31c183ddef241479d9a08d40156b026e1ce2912c3aea1aa6d14aa67a7c4feb6d",
     "dialog-validation.js": "a88d7f8c28784d271457afab98f7c88b45dd770e344c4b6970f369577d8140af",
