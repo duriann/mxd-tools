@@ -822,7 +822,7 @@
         <header class="screen-banner monitor-heading">
           <div class="page-intro">
             <h1>掉落物提醒</h1>
-            <p>识别地面上的物品图标。请共享游戏窗口，并在监控时收起背包、商店等物品界面。</p>
+            <p>共享游戏窗口，识别地面上的物品图标。</p>
           </div>
           <div class="screen-banner-art" aria-hidden="true"><span></span></div>
           <div class="toolbar">
@@ -835,6 +835,7 @@
           <section class="panel drop-config" aria-labelledby="dropConfigTitle">
             <h2 id="dropConfigTitle">选择要提醒的物品</h2>
             <label class="option"><input id="dropEnabled" type="checkbox" />启用掉落物提醒</label>
+            <label class="option"><input id="dropFilterInventory" type="checkbox" />过滤背包物品</label>
             <div class="drop-field">
               <label for="dropMinScore">图标匹配阈值 <output id="dropMinScoreValue" for="dropMinScore">92%</output></label>
               <input id="dropMinScore" type="range" min="85" max="99" step="1" value="92" aria-describedby="dropMinScoreHint" />
@@ -861,7 +862,7 @@
                 <button id="dropSetRegion" type="button" disabled>框选地面区域</button>
                 <button id="dropClearRegion" type="button" disabled>清除选区</button>
               </div>
-              <small id="dropRegionNote">默认扫描游戏场景，排除底部状态栏与可识别的小地图。</small>
+              <small id="dropRegionNote">默认全屏扫描，排除底部状态栏和可识别的小地图。</small>
             </details>
           </section>
           <div class="drop-side">
